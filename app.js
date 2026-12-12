@@ -9,7 +9,7 @@ const ROOMS = [
     id: "living",
     name: "ห้องนั่งเล่น",
     floor: "ชั้น 1",
-    img: "assets/living.jpg",
+    img: "living.jpg",
     lead: "ห้องนั่งเล่นโล่งต่อเนื่องกับบันไดและมุมทำงาน รับแสงจากหน้าต่างบานโค้งและประตูกระจกที่เปิดออกสวน",
     points: [
       "โซฟาเข้ามุมหันหน้าไปทางหน้าต่างบานโค้ง พร้อมม้านั่งริมหน้าต่าง",
@@ -22,7 +22,7 @@ const ROOMS = [
     id: "dining",
     name: "ครัวและห้องทานอาหาร",
     floor: "ชั้น 1",
-    img: "assets/dining.jpg",
+    img: "dining.jpg",
     lead: "ครัวตัวแอลต่อกับโต๊ะทานอาหารทรงกลม เปิดรับวิวสวนและสระน้ำผ่านประตูกระจกบานเลื่อน",
     points: [
       "ครัวตัวแอล ตู้เรียบโทนขาวนวล เตาไฟฟ้าและเตาอบบิลท์อิน",
@@ -35,7 +35,7 @@ const ROOMS = [
     id: "stairs",
     name: "บันไดและโถงทางเข้า",
     floor: "ชั้น 1 – ชั้น 2",
-    img: "assets/stairs.jpg",
+    img: "stairs.jpg",
     lead: "บันไดไม้ตัวยูขึ้นชั้น 2 มีฉากไม้ระแนงเป็นจุดเด่น และหน้าต่างสูงรับแสงธรรมชาติเข้าช่องบันได",
     points: [
       "ฉากไม้ระแนงตั้งสูงตลอดแนวบันได",
@@ -48,7 +48,7 @@ const ROOMS = [
     id: "bathroom",
     name: "ห้องน้ำ",
     floor: "ชั้น 1 และ ชั้น 2",
-    img: "assets/bathroom.jpg",
+    img: "bathroom.jpg",
     lead: "ห้องน้ำโทนหินอ่อนอ่อน แยกส่วนอาบน้ำด้วยกระจกกรอบดำ ตกแต่งด้วยตู้ไม้โอ๊คและไฟซ่อนรอบกระจก",
     points: [
       "ส่วนอาบน้ำกระจกกรอบดำ พร้อมช่องวางของติดผนังมีไฟ",
@@ -61,7 +61,7 @@ const ROOMS = [
     id: "bedroom",
     name: "ห้องนอนใหญ่",
     floor: "ชั้น 2",
-    img: "assets/bedroom.jpg",
+    img: "bedroom.jpg",
     lead: "ห้องนอนโทนไม้และผ้าลินินสีอ่อน มีระเบียงและโต๊ะทำงานริมหน้าต่าง",
     points: [
       "หัวเตียงบุนวมต่อเนื่องกับแผงไม้ติดผนัง พร้อมโต๊ะข้างเตียงลอย",
@@ -74,7 +74,7 @@ const ROOMS = [
     id: "lounge",
     name: "ห้องนั่งเล่นชั้น 2",
     floor: "ชั้น 2",
-    img: "assets/lounge.jpg",
+    img: "lounge.jpg",
     lead: "พื้นที่นั่งเล่นและทำงานบนชั้น 2 ล้อมด้วยหน้าต่างหลายบาน เห็นวิวต้นไม้ทั่วทิศ",
     points: [
       "โซฟาเข้ามุมติดม้านั่งริมหน้าต่างบานโค้ง",
@@ -124,7 +124,7 @@ function planSVG(currentId) {
 
 function planBlock(currentId, mini) {
   return `<div class="plan-wrap${mini ? " mini" : ""}">
-    <img src="assets/floorplan.jpg" alt="แบบแปลนบ้าน ชั้น 1 (ซ้าย) และชั้น 2 (ขวา)" width="${PLAN_W}" height="${PLAN_H}">
+    <img src="floorplan.jpg" alt="แบบแปลนบ้าน ชั้น 1 (ซ้าย) และชั้น 2 (ขวา)" width="${PLAN_W}" height="${PLAN_H}">
     ${planSVG(currentId)}
   </div>`;
 }
@@ -154,7 +154,7 @@ function pageHome() {
         <a class="btn" href="#/plan">เปิดแบบแปลน</a>
       </div>
       <a class="hero-img" href="#/room/living" aria-label="ดูห้องนั่งเล่น">
-        <img src="assets/living.jpg" alt="ห้องนั่งเล่นชั้น 1">
+        <img src="living.jpg" alt="ห้องนั่งเล่นชั้น 1">
       </a>
     </section>
 
